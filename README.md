@@ -75,6 +75,7 @@ Paste the content of [`gather-mod-menu.js`](gather-mod-menu.js) (all modules in 
 | [Custom objects](#custom-objects)   | Your own images on the map, seen by everyone                      |
 | [Auto away](#auto-away)             | Away or Busy when you leave your computer, back when you return   |
 | [Seasonal themes](#seasonal-themes) | Halloween, Christmas and Easter looks for Gather and its objects  |
+| [Soundboard](#soundboard)           | Your own sounds, heard by everyone who hears you                  |
 
 Shared code lives in internal libraries (map helpers, map picking, previews, placements journal, job queue, hub API, path animation math), installed automatically when a module needs them.
 
@@ -221,6 +222,14 @@ What a theme changes:
 The switch in the panel turns the season's theme off: Gather's usual look comes back until the next season, which turns on again. Outside these dates there is no theme to turn on. Walls, floors, avatars and custom objects keep their look, under the map effects.
 
 ![Seasonal themes](docs/media/seasonal-themes.gif)
+
+### Soundboard
+
+- **Your own sounds**: add audio files from your computer (mp3, wav, ogg…, up to 3 MB and 60 s each). They stay in this browser.
+- **Everyone who hears you hears them**, with or without the mod: a click plays the sound into the audio Gather sends, after its noise filter so it isn't cleaned out. You hear it too, and you can talk over it.
+- **Only while your mic is on and someone is close enough to hear you**, like your voice. Otherwise only you hear it, and the panel says why. A volume slider and a Stop button.
+
+![Soundboard](docs/media/soundboard.gif)
 
 ## Using the panel
 
