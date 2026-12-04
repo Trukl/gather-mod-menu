@@ -933,6 +933,26 @@
           ]
         }
       ]
+    },
+    {
+      "id": "soundboard",
+      "kind": "module",
+      "name": "Soundboard",
+      "description": "Play your own sounds to everyone who hears you in Gather, with or without the mod, while your mic is on. The sound files stay in this browser.",
+      "file": "src/modules/soundboard.js",
+      "icon": "megaphone",
+      "version": "1.0.0",
+      "requires": {},
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-04",
+          "changes": [
+            "New module: add audio files from your computer (mp3, wav, ogg…, up to 3 MB and 60 s each) and play them with a click. Everyone who hears you hears them too, with or without the mod, and you hear them as well. They are mixed into the audio Gather sends after its noise filter, so it doesn't clean them out.",
+            "Only while your mic is on and someone is close enough to hear you; otherwise only you hear the sound, and the panel says why. A volume slider and a Stop button. The files stay in this browser."
+          ]
+        }
+      ]
     }
   ]
 }
