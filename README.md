@@ -240,6 +240,10 @@ The switch in the panel turns the season's theme off: Gather's usual look comes 
 - **It switches when a time comes**, and catches up when Gather opens or your computer wakes up (opened at 19:00, you get the night version).
 - **A background you pick by hand in Gather stays** until the next time on the list, and stops a slideshow. Changing the backgrounds or the time of the slot running now applies them right away.
 
+![Background schedule](docs/media/background-schedule.gif)
+
+<sub>Recorded with the camera off, so nobody else saw the switches: a slideshow plays once the camera is on.</sub>
+
 ## Using the panel
 
 **Install only what you want** from ⚙ Settings; “What's new” lists the changelogs.
