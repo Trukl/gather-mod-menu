@@ -61,21 +61,22 @@ Paste the content of [`gather-mod-menu.js`](gather-mod-menu.js) (all modules in 
 
 ## Modules
 
-| Module                              | What you get                                                      |
-| ----------------------------------- | ----------------------------------------------------------------- |
-| [Teleport](#teleport)               | Teleport instead of walking: to your desk, a player, a saved spot |
-| [Fun](#fun)                         | Flee a player; animate map objects, seen by everyone              |
-| [Build](#build)                     | Free placement, Place on…, linked objects, bulk delete            |
-| [Outfits](#outfits)                 | Saved outfits, plus “No outfit” and “Invisible”                   |
-| [Desks](#desks)                     | Desk decoration presets, with an automatic backup                 |
-| [Constructions](#constructions)     | Reusable groups of objects, placed in one click                   |
-| [Placed objects](#placed-objects)   | Journal of what the mod placed, to delete it again                |
-| [Share presets](#share-presets)     | Export and import your presets as JSON                            |
-| [Community hub](#community-hub)     | Outfits, desks and constructions shared by others                 |
-| [Custom objects](#custom-objects)   | Your own images on the map, seen by everyone                      |
-| [Auto away](#auto-away)             | Away or Busy when you leave your computer, back when you return   |
-| [Seasonal themes](#seasonal-themes) | Halloween, Christmas and Easter looks for Gather and its objects  |
-| [Soundboard](#soundboard)           | Your own sounds, heard by everyone who hears you                  |
+| Module                                      | What you get                                                      |
+| ------------------------------------------- | ----------------------------------------------------------------- |
+| [Teleport](#teleport)                       | Teleport instead of walking: to your desk, a player, a saved spot |
+| [Fun](#fun)                                 | Flee a player; animate map objects, seen by everyone              |
+| [Build](#build)                             | Free placement, Place on…, linked objects, bulk delete            |
+| [Outfits](#outfits)                         | Saved outfits, plus “No outfit” and “Invisible”                   |
+| [Desks](#desks)                             | Desk decoration presets, with an automatic backup                 |
+| [Constructions](#constructions)             | Reusable groups of objects, placed in one click                   |
+| [Placed objects](#placed-objects)           | Journal of what the mod placed, to delete it again                |
+| [Share presets](#share-presets)             | Export and import your presets as JSON                            |
+| [Community hub](#community-hub)             | Outfits, desks and constructions shared by others                 |
+| [Custom objects](#custom-objects)           | Your own images on the map, seen by everyone                      |
+| [Auto away](#auto-away)                     | Away or Busy when you leave your computer, back when you return   |
+| [Seasonal themes](#seasonal-themes)         | Halloween, Christmas and Easter looks for Gather and its objects  |
+| [Soundboard](#soundboard)                   | Your own sounds, heard by everyone who hears you                  |
+| [Background schedule](#background-schedule) | Your camera background by time of day, or as a slideshow          |
 
 Shared code lives in internal libraries (map helpers, map picking, previews, placements journal, job queue, hub API, path animation math), installed automatically when a module needs them.
 
@@ -230,6 +231,18 @@ The switch in the panel turns the season's theme off: Gather's usual look comes 
 - **Only while your mic is on and someone is close enough to hear you**, like your voice. Otherwise only you hear it, and the panel says why. A volume slider and a Stop button.
 
 ![Soundboard](docs/media/soundboard.gif)
+
+### Background schedule
+
+- **Your camera background at set times**: a day version from 08:00 and a night version from 17:00, or as many times as you want. Each time gets one of your backgrounds: the images you uploaded in Gather's camera settings, Gather's own images, blur or none.
+- **Or a slideshow**: pick “Slideshow” and click several backgrounds in the order they play (numbered), and how often they change (every second, every 5 minutes…). They play in turn until the next time, like a GIF made of your images. Gather keeps up to 15 uploaded images.
+- **Everyone sees it**, with or without the mod: it changes your background the way Gather's own picker does, even during a call. A slideshow only plays while your camera is on, and its frames are not saved in Gather's settings nor sent to its analytics (only the background a time starts with is, as when you pick one yourself).
+- **It switches when a time comes**, and catches up when Gather opens or your computer wakes up (opened at 19:00, you get the night version).
+- **A background you pick by hand in Gather stays** until the next time on the list, and stops a slideshow. Changing the backgrounds or the time of the slot running now applies them right away.
+
+![Background schedule](docs/media/background-schedule.gif)
+
+<sub>Recorded with the camera off, so nobody else saw the switches: a slideshow plays once the camera is on.</sub>
 
 ## Using the panel
 
