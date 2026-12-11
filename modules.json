@@ -7,9 +7,16 @@
       "description": "Mods panel, settings, module manager and launcher bridge. Always installed.",
       "file": "src/core.js",
       "icon": "puzzle",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "requires": {},
       "changelog": [
+        {
+          "version": "1.10.0",
+          "date": "2026-12-10",
+          "changes": [
+            "New icons for the Background schedule module."
+          ]
+        },
         {
           "version": "1.9.0",
           "date": "2026-10-27",
@@ -950,6 +957,27 @@
           "changes": [
             "New module: add audio files from your computer (mp3, wav, ogg…, up to 3 MB and 60 s each) and play them with a click. Everyone who hears you hears them too, with or without the mod, and you hear them as well. They are mixed into the audio Gather sends after its noise filter, so it doesn't clean them out.",
             "Only while your mic is on and someone is close enough to hear you; otherwise only you hear the sound, and the panel says why. A volume slider and a Stop button. The files stay in this browser."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "background-schedule",
+      "kind": "module",
+      "name": "Background schedule",
+      "description": "Switches your camera background at the times you set, e.g. a day version from 08:00 and a night version from 17:00, or plays several in turn every few seconds, like a GIF made of your images. Any number of times, each with your uploads, Gather's images, blur or none. Everyone sees it, with or without the mod. A background picked by hand in Gather stays until the next switch.",
+      "file": "src/modules/background-schedule.js",
+      "icon": "sun-moon",
+      "version": "1.0.0",
+      "requires": {},
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10",
+          "changes": [
+            "New module: switch your camera background at the times you set (a day version from 08:00, a night version from 17:00…). Add as many times as you want, each with one of your backgrounds: your uploads, Gather's images, blur or none.",
+            "Slideshows: a time can play several backgrounds in turn, every second or every few minutes, until the next time, like a GIF made of your images. It plays while your camera is on, and its frames are neither saved in Gather's settings nor sent to its analytics.",
+            "It switches when a time comes, even during a call, and catches up when Gather opens or your computer wakes. A background picked by hand in Gather stays until the next switch."
           ]
         }
       ]
