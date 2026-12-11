@@ -1857,6 +1857,7 @@
     "circle-check": '<circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/>',
     "clipboard-paste":
       '<path d="M11 14h10"/><path d="M16 4h2a2 2 0 0 1 2 2v1.344"/><path d="m17 18 4-4-4-4"/><path d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 1.793-1.113"/><rect x="8" y="2" width="8" height="4" rx="1"/>',
+    clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
     copy: '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
     download:
       '<path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/>',
@@ -1922,6 +1923,8 @@
       '<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>',
     sparkles:
       '<path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/>',
+    "sun-moon":
+      '<path d="M12 2v2"/><path d="M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715"/><path d="M16 12a4 4 0 0 0-4-4"/><path d="m19 5-1.256 1.256"/><path d="M20 12h2"/>',
     "trash-2":
       '<path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
     "triangle-alert":
@@ -1947,7 +1950,7 @@
   ].join("\n");
 })();
 
-window.__gatherMods.bundleCatalog = {"modules":[{"id":"core","kind":"core","name":"Core","description":"Mods panel, settings, module manager and launcher bridge. Always installed.","icon":"puzzle","version":"1.9.0","requires":{},"changelog":[{"version":"1.9.0","date":"2026-10-27","changes":["The Mods panel no longer reloads when you come back to the map from another tab of Gather (chat, calendar…): it is back right away, as you left it. It no longer shows up in those other tabs.","A new module offers itself once in a window, with its description and an Install button, instead of only a “New” badge in the settings."]},{"version":"1.8.0","date":"2026-10-26","breaking":true,"notice":"Security update: the mod now sends your Gather sign-in token to the community hub only once, to sign in. Older versions sent it every 2 minutes, so they are turned off until you update.","changes":["Your Gather sign-in token is only sent to the community hub once, to sign in: presence pings and install reports now use the hub session.","Hub requests can no longer be redirected by a value left in the page's storage (only a local test hub can replace the community hub).","A malformed answer of the hub can no longer keep the mod from starting."]},{"version":"1.7.0","date":"2026-10-22","changes":["Players running the mod are marked: a halo under their avatar, in Gather's accent color (so it follows Seasonal themes), and a puzzle piece after their name, on the map and in the people list.","While it runs, the mod tells the community hub every 2 minutes, with your Gather account, and learns which online players run it too. Turn off “Show that I use the mod” at the top of ⚙ Settings → Modules to hide yours; you still see the others."]},{"version":"1.6.0","date":"2026-10-17","changes":["New look that matches Gather: the Mods panel lists your modules with their icon, a badge on a folded section tells what is running (“On”, “2 playing”…), and announcements fit in one card.","Settings in three tabs (Modules, What's new, Updates); each module shows its icon, version, features and a switch.","Announcements, mod news and required updates open in a cleaner window; several announcements are read one after the other with “Next”."]},{"version":"1.5.0","date":"2026-10-14","changes":["Announcements: messages from the mod author (maintenance, incident…) open a window once, then stay at the top of the Mods panel until they expire. The core checks for them every 10 minutes."]},{"version":"1.4.0","date":"2026-10-13","notice":"Animations, placed objects and desk objects now survive a new version of the map. Those made on lemlist before its map was republished on Oct 13 were lost: please recreate your animations.","changes":["Mod news: important changes (breaking changes, things to redo) open a “Mod news” window once, when you open Gather or when an update brings them; they also stand out in the changelogs.","Required updates: when a module no longer works without its new version (breaking change), an “Update required” window asks you to update it or disable it, and the module stays off until then. If the core itself is outdated, the whole mod stays off until you update it or turn it off."]},{"version":"1.3.0","date":"2026-10-13","changes":["On first install and after each update, tells the community hub which module versions this install runs, with your Gather account, so the author knows how many installs run which version."]},{"version":"1.2.0","date":"2026-10-09","changes":["Every module has a “Changelog” link in Settings, installed or not.","Turning on a module you don't have asks first: it shows the version, its latest changes and the libraries it brings, then “Install”.","Modules with several features list them under their row: click one to hide it from the panel and turn it off (e.g. Flee mode)."]},{"version":"1.1.2","date":"2026-10-09","changes":["What's new only shows updates to install and the last update you installed; “Show full history” unfolds the rest."]},{"version":"1.1.1","date":"2026-10-09","changes":["Settings tell you in red when the launcher is no longer running, instead of showing stale information and settings that do nothing.","What's new highlights the changes of the last update you installed, until the module's next update."]},{"version":"1.1.0","date":"2026-10-09","changes":["What's new and Review updates highlight what you haven't installed yet in green.","“New” and “Update” badges are green; a module being uninstalled or no longer published is shown in red.","A module that is no longer published gets an “Uninstall” button instead of a note pointing to the launcher settings file.","Changelog lines starting with “Removed:” are shown in red."]},{"version":"1.0.0","date":"2026-10-08","changes":["The mod is split into modules: pick the features you want in ⚙ Settings, only their code runs and gets updated.","New modules show up in Settings with a “New” badge and are never installed automatically.","“What's new” lists the changelog of your modules; “Review updates” shows it next to the exact code diff."]}]},{"id":"map","kind":"lib","name":"Map helpers","description":"Shared map object helpers.","version":"1.5.0","requires":{},"changelog":[{"version":"1.5.0","date":"2026-10-26","changes":["Imported and community hub desks and constructions get the hub's limits: 200 objects, 5 nesting levels, positions within 100 tiles, names of 40 characters."]},{"version":"1.4.0","date":"2026-10-21","changes":["Animations share one frame loop: 30 fps while Gather's window has the focus, 7 while it shows without it (like Gather itself), none while it is hidden or minimized. It runs on a timer instead of every screen refresh, and skips the frames Gather already draws by itself."]},{"version":"1.3.1","date":"2026-10-21","changes":["Anchors for what the mod places on the map: references to objects spread over it, and the shift most of those still there agree on after a new version of the map."]},{"version":"1.3.0","date":"2026-10-15","changes":["Virtual objects: images drawn by a module (Custom objects) can be found, referenced and named like map objects."]},{"version":"1.2.0","date":"2026-10-13","changes":["Stable references to objects (Gather's hashIdentifier, plus type and position), so what the mod tracks survives a new version of the map."]},{"version":"1.1.0","date":"2026-10-08","changes":["Can force Gather to redraw the map, which it otherwise only does when something changes.","Box selection toggles objects, like a click."]},{"version":"1.0.0","date":"2026-10-08","changes":["Initial version."]}]},{"id":"map-pick","kind":"lib","name":"Map picking","description":"Shared object selection on the map (click, box, scroll to cycle).","version":"1.3.0","requires":{"map":"1.3.0"},"changelog":[{"version":"1.3.0","date":"2026-10-17","changes":["Map tooltips look like Gather's (dark, with a 2/3 counter) and the box selection uses the space's accent color."]},{"version":"1.2.0","date":"2026-10-15","changes":["A selection can include custom objects (animations, bulk delete), picked by their visible pixels and stacked by their plane."]},{"version":"1.1.0","date":"2026-10-14","changes":["A selection session can name the hovered object its own way and draw more than outlines (lines between objects)."]},{"version":"1.0.1","date":"2026-10-08","changes":["Selection outlines show up and go away immediately, even when started or stopped from the panel.","The yellow hover outline follows the object named in the tooltip, even between close objects."]},{"version":"1.0.0","date":"2026-10-08","changes":["Initial version."]}]},{"id":"previews","kind":"lib","name":"Previews","description":"Shared outfit and object previews.","version":"1.1.0","requires":{},"changelog":[{"version":"1.1.0","date":"2026-10-17","changes":["Hover previews are a floating card that follows Gather's light or dark theme."]},{"version":"1.0.0","date":"2026-10-08","changes":["Initial version."]}]},{"id":"placements","kind":"lib","name":"Placements journal","description":"Shared journal of the objects placed with the mod.","version":"1.1.0","requires":{"map":"1.2.0"},"changelog":[{"version":"1.1.0","date":"2026-10-13","changes":["Placements are kept per floor with stable references, so they survive a new version of the map."]},{"version":"1.0.0","date":"2026-10-08","changes":["Initial version."]}]},{"id":"jobs","kind":"lib","name":"Job queue","description":"Shared queue that runs map edits one after the other, in click order.","version":"1.0.0","requires":{},"changelog":[{"version":"1.0.0","date":"2026-10-09","changes":["Initial version."]}]},{"id":"motion","kind":"lib","name":"Motion","description":"Shared math of path animations: steps, shapes, easings, formulas, block or per-object movement.","version":"1.0.0","requires":{},"changelog":[{"version":"1.0.0","date":"2026-10-15","changes":["Initial version."]}]},{"id":"hub-api","kind":"lib","name":"Hub API","description":"Shared requests to the community hub, signed in with your Gather account.","version":"1.4.0","requires":{},"changelog":[{"version":"1.4.0","date":"2026-10-26","changes":["Uses the core's hub session, shared with presence pings and install reports."]},{"version":"1.3.0","date":"2026-10-13","changes":["Tells the hub which module versions are running, so it can ask for a required update."]},{"version":"1.2.0","date":"2026-10-13","changes":["Uses the core's hub address and Gather sign-in, shared with install reports."]},{"version":"1.1.0","date":"2026-10-12","changes":["Signs in to the hub with your Gather account: what you publish belongs to the account, from the app and the browser alike. Only the Gather account id is kept by the hub."]},{"version":"1.0.0","date":"2026-10-09","changes":["Initial version."]}]},{"id":"teleport","kind":"module","name":"Teleport","description":"Teleport mode (every “Go to” and double-click teleports), TP to your desk, TP to players and saved locations.","icon":"zap","version":"1.3.0","requires":{"map":"1.2.0"},"changelog":[{"version":"1.3.0","date":"2026-10-17","changes":["New look that matches Gather: Teleport mode is a switch, players have avatars, teleport and delete buttons appear on hover, and “On” shows on the folded section."]},{"version":"1.2.0","date":"2026-10-13","changes":["Saved locations follow the map when an admin publishes a new version that shifts it (locations saved before this version don't move)."]},{"version":"1.1.0","date":"2026-10-09","changes":["Teleport mode, TP to my desk, Players and Saved locations can each be hidden in Settings (a hidden Teleport mode is off)."]},{"version":"1.0.0","date":"2026-10-08","changes":["Teleport mode, TP to desk, TP to players and saved locations, now in one module."]}]},{"id":"fun","kind":"module","name":"Fun","description":"Gimmicks. Flee mode: keep your distance from a chosen player. Animations: make objects follow a path of steps (lines, waves, arcs, orbits, formulas) with easings, pauses and turns, seen by everyone with this module.","icon":"sparkles","version":"1.12.0","requires":{"map":"1.4.0","map-pick":"1.2.0","hub-api":"1.1.0","motion":"1.0.0"},"changelog":[{"version":"1.12.0","date":"2026-10-27","changes":["“Close the loop” in the animation studio: a last step goes from the last point back to where the path starts, as if you put a last point on the start. With Loop, the objects go round: three points in a U make a square. Points you add afterwards go before it, and older versions play it the same."]},{"version":"1.11.0","date":"2026-10-26","changes":["Only your own animations saved before stable references (or those you have the key of) are moved to the floor; the others wait for their author."]},{"version":"1.10.0","date":"2026-10-21","changes":["Animations use less CPU: the map is no longer drawn twice per frame (30 fps while Gather's window has the focus), drops to 7 fps without the focus like Gather itself, and stops while the window is hidden or minimized."]},{"version":"1.9.1","date":"2026-10-21","changes":["Back and forth and wave animations follow the map when a new version of it shifts everything: their end point stayed where it was, so the objects went to the wrong place. Orbits and path animations already followed."]},{"version":"1.9.0","date":"2026-10-17","changes":["New look that matches Gather: avatars and a footprints button to flee, play/pause icons on your animations with edit and delete on hover, and an eye to hide or show the others' animations.","Cleaner animation studio: segmented choices, fields with units, step actions as icons, a round play button and Save at the bottom.","The folded section shows “Fleeing” or how many of your animations are playing."]},{"version":"1.8.0","date":"2026-10-16","changes":["Studio steps: ↑ ↓ change the order the points are reached in, ⧉ duplicates a step (the copy makes the same move again from where it ends).","The others' animations on the map are listed under yours, with their author: “Hide” stops showing one on your screen only (“Show” brings it back)."]},{"version":"1.7.1","date":"2026-10-16","changes":["Saving (or closing the studio) while adding points or selecting objects no longer leaves the studio stuck on “Saving…”: the animation was saved, the window just did not close."]},{"version":"1.7.0","date":"2026-10-15","changes":["Animation studio: a floating window where an animation is a path of steps, drawn on the map with numbered points to drag. Each step has its shape (line, wave, arc, orbit, or your own x(t) and y(t) formulas), easing (smooth, overshoot, bounce, elastic, or your own f(t)), duration, pause and turn.","The selection moves as one block (it turns as one piece, around its center) or each object on its own, one after the other with a stagger (selection order, left to right, top to bottom or random). At the end, the path loops, plays back (ping-pong) or stops.","Preview with play, pause and a timeline. What sits on an object moves and turns with it.","Earlier animations keep playing; ✎ opens them in the studio and saves them as paths. Mods before Fun 1.7.0 don't show path animations."]},{"version":"1.6.0","date":"2026-10-15","changes":["Animate custom objects: select them like other objects (alone or with real objects) in New animation or ✎."]},{"version":"1.5.0","date":"2026-10-14","changes":["Edit your animations (✎): objects, movement, point, speed and name. The preview replaces the animation until you save, then it restarts for everyone."]},{"version":"1.4.0","date":"2026-10-13","changes":["Animations survive a new version of the map: they belong to the floor and find their objects again, even if the map moved. Existing animations are converted the first time someone with this version opens their map."]},{"version":"1.3.0","date":"2026-10-12","changes":["Your animations belong to your Gather account: start, stop or delete them from the app or the browser. Those you created before are moved to your account when you open their map."]},{"version":"1.2.0","date":"2026-10-09","changes":["Flee mode and Animations can each be hidden in Settings; a hidden one is turned off (hidden animations are no longer fetched nor played).","The animation list only shows yours; the others' still play on the map."]},{"version":"1.1.0","date":"2026-10-09","changes":["Animations: select objects, make them orbit around a point or move back and forth in a straight line or along a wave, with a live preview, then save.","Everyone on the map who has this module sees your animations, in sync; only you can start, stop or delete yours.","Nothing is sent to Gather's server: objects only move on screen, and the map is redrawn at 30 fps at most while an animation runs."]},{"version":"1.0.0","date":"2026-10-08","changes":["Flee mode moves here from the player list."]}]},{"id":"build","kind":"module","name":"Build","description":"Free placement in the build tool, “Place on…” to put objects on any other object, and bulk delete (click or drag a box to select).","icon":"hammer","version":"1.6.0","requires":{"map":"1.3.0","map-pick":"1.2.0","placements":"1.0.0","jobs":"1.0.0"},"changelog":[{"version":"1.6.0","date":"2026-10-17","changes":["New look that matches Gather: Free placement is a switch; Place on…, Show linked objects and Bulk delete… light up while active, with their status and Cancel right under them."]},{"version":"1.5.0","date":"2026-10-15","changes":["Bulk delete also selects and deletes custom objects."]},{"version":"1.4.0","date":"2026-10-14","changes":["Show linked objects…: outlines what sits on what (Place on…, tables, shelves), supports in green and objects on them in cyan, each joined to its support; hover tells what an object is on, click an object to see only its group."]},{"version":"1.3.0","date":"2026-10-09","changes":["Free placement, Place on… and Bulk delete can each be hidden in Settings (a hidden Free placement is off)."]},{"version":"1.2.0","date":"2026-10-09","changes":["Place on… and bulk delete no longer wait for the previous one to finish: start the next one right away, it is queued."]},{"version":"1.1.0","date":"2026-10-08","changes":["Objects moved with Place on… are listed in Placed objects.","Dragging a box over already selected objects deselects them, like a click."]},{"version":"1.0.0","date":"2026-10-08","changes":["Free placement, Place on… and bulk delete, now in one module."]}]},{"id":"outfits","kind":"module","name":"Outfits","description":"Save and apply outfits, including “No outfit” and “Invisible”.","icon":"shirt","version":"1.2.0","requires":{"previews":"1.0.0"},"changelog":[{"version":"1.2.0","date":"2026-10-26","changes":["Imported and community hub outfits get the hub's limits: wearable ids only, names of 40 characters."]},{"version":"1.1.0","date":"2026-10-17","changes":["New look that matches Gather: name and Save in one field, icons for No outfit, Invisible and your outfits, publish and delete on hover."]},{"version":"1.0.0","date":"2026-10-08","changes":["Outfit presets as a module."]}]},{"id":"desks","kind":"module","name":"Desks","description":"Save and swap your desk decoration, and pick which objects belong to your desk.","icon":"lamp-desk","version":"1.5.0","requires":{"map":"1.5.0","map-pick":"1.0.0","previews":"1.0.0","placements":"1.1.0","jobs":"1.0.0"},"changelog":[{"version":"1.5.0","date":"2026-10-26","changes":["Imported and community hub desks get the hub's limits (200 objects, positions within 100 tiles); an empty desk is refused."]},{"version":"1.4.0","date":"2026-10-17","changes":["New look that matches Gather: picking desk objects is a switch that shows how many objects your desk has, with Reset next to it; publish and delete appear on hover."]},{"version":"1.3.0","date":"2026-10-13","changes":["The objects picked for your desk survive a new version of the map."]},{"version":"1.2.0","date":"2026-10-09","changes":["Picking another desk while one is being applied stops it and applies the new one; “↩ Previous desk” still brings back the desk you had before the first one."]},{"version":"1.1.0","date":"2026-10-08","changes":["Objects added by a desk preset are listed in Placed objects.","Dragging a box over desk objects already picked removes them, like a click."]},{"version":"1.0.0","date":"2026-10-08","changes":["Desk presets as a module."]}]},{"id":"constructions","kind":"module","name":"Constructions","description":"Save a group of objects and place it anywhere on the map in one click.","icon":"boxes","version":"1.4.0","requires":{"map":"1.5.0","map-pick":"1.0.0","previews":"1.0.0","placements":"1.0.0","jobs":"1.0.0"},"changelog":[{"version":"1.4.0","date":"2026-10-26","changes":["Imported and community hub constructions get the hub's limits (200 objects, positions within 100 tiles); an empty one is refused."]},{"version":"1.3.0","date":"2026-10-17","changes":["New look that matches Gather: New and Remove last side by side, the object count of each construction, publish and delete on hover."]},{"version":"1.2.0","date":"2026-10-09","changes":["Place several constructions and click “↶ Delete last” several times without waiting: each action is queued and runs in order."]},{"version":"1.1.0","date":"2026-10-08","changes":["“↶ Undo” becomes “↶ Delete last”, using the shared journal of placed objects (keeps your history).","Dragging a box over already selected objects deselects them, like a click."]},{"version":"1.0.0","date":"2026-10-08","changes":["Constructions as a module."]}]},{"id":"placed","kind":"module","name":"Placed objects","description":"Everything you placed with the mod on this map (constructions, desk presets, Place on…): delete the last one, any of them, or all.","icon":"history","version":"1.3.0","requires":{"map":"1.2.0","placements":"1.1.0","jobs":"1.0.0"},"changelog":[{"version":"1.3.0","date":"2026-10-17","changes":["New look that matches Gather: a Remove last button, Delete all asks in a red card with the count, and each placement shows its kind, size and date."]},{"version":"1.2.0","date":"2026-10-13","changes":["Placed objects are listed per floor and survive a new version of the map."]},{"version":"1.1.0","date":"2026-10-09","changes":["Deletions no longer wait for the previous one: click several ✕ or “↶ Delete last” in a row, they are queued and run in order."]},{"version":"1.0.0","date":"2026-10-08","changes":["New module: list what the mod placed on this map, hover to see it, delete the last placement, any of them, or all (everything is outlined in red before you confirm)."]}]},{"id":"share","kind":"module","name":"Share presets","description":"Export and import the presets of your installed modules as JSON.","icon":"share-2","version":"1.1.0","requires":{},"changelog":[{"version":"1.1.0","date":"2026-10-17","changes":["New look that matches Gather: Export, Import and Paste buttons with icons, and a clear success or error message."]},{"version":"1.0.0","date":"2026-10-08","changes":["Export and import only cover the preset modules you have installed."]}]},{"id":"hub","kind":"module","name":"Community hub","description":"Browse, preview, add and publish presets shared by others.","icon":"globe","version":"1.2.0","requires":{"previews":"1.0.0","hub-api":"1.1.0"},"changelog":[{"version":"1.2.0","date":"2026-10-17","changes":["New look that matches Gather: a larger browse window with search, a type switch, refresh, and preset cards with Add."]},{"version":"1.1.0","date":"2026-10-12","changes":["Your published presets belong to your Gather account: delete them from the app or the browser. Those you published before are moved to your account the next time you open the hub."]},{"version":"1.0.1","date":"2026-10-09","changes":["Hub requests go through the shared hub library, also used by animations."]},{"version":"1.0.0","date":"2026-10-08","changes":["Hub tabs follow your installed preset modules."]}]},{"id":"custom","kind":"module","name":"Custom objects","description":"Your own images on the map, seen by everyone with this module: anywhere (size, layer, base line, collision) or over a real object to restyle it.","icon":"image","version":"1.10.0","requires":{"map":"1.4.0","map-pick":"1.2.0","hub-api":"1.3.0"},"changelog":[{"version":"1.10.0","date":"2026-10-27","changes":["Move your images in one gesture: hold Alt and drag one on the map, or click its move button in the list, then where it goes. It is saved as soon as it lands, without opening the editor; Esc cancels."]},{"version":"1.9.0","date":"2026-10-26","changes":["Images are loaded without cookies nor referrer, and those over 8 MB or 16 megapixels are refused before they are decoded, so one image can't freeze Gather.","Image URLs can no longer change the look of the list of your custom objects."]},{"version":"1.8.0","date":"2026-10-21","changes":["Animated images use less CPU: up to 30 fps while Gather's window has the focus, 7 while it shows without it, and they stop while it is hidden or minimized."]},{"version":"1.7.1","date":"2026-10-21","changes":["Images follow the map when an admin publishes a new version that shifts everything (Gather trims the map to its content): each keeps references to 5 objects spread over the map and moves by what most of them moved, so a deleted or moved object doesn't matter. They are set when you place, move or copy an image; images placed before get them the first time their owner opens their map with this version."]},{"version":"1.7.0","date":"2026-10-17","changes":["New look that matches Gather: an editor card with property rows, a Collision switch and a Back/Front control, image thumbnails in the list and icon actions on hover."]},{"version":"1.6.0","date":"2026-10-16","changes":["Images and restyles are hidden in Gather's simplified view (zoomed out), like the map's own objects, and come back with the full view."]},{"version":"1.5.0","date":"2026-10-16","changes":["Hover one of your images in the list to see it outlined in red on the map, even while an animation moves it."]},{"version":"1.4.0","date":"2026-10-15","changes":["Images and restyles turn with Fun 1.7.0 animations, around the middle of their base line (images) or with the object they restyle."]},{"version":"1.3.0","date":"2026-10-15","changes":["Animated GIFs (and animated WebP or PNG) play on the map, for images and restyles, in sync for everyone. Very long or very large animations (over 300 frames or 16 million pixels in all) stay still on their first frame."]},{"version":"1.2.0","date":"2026-10-15","changes":["Place copies (＋): images follow the pointer and every click places one more, like a Gather object; for a restyle, every clicked object gets the same image. Esc to stop.","Placed images behave like map objects: Fun animates them and Bulk delete deletes them."]},{"version":"1.1.0","date":"2026-10-15","changes":["Plane: “▼ Back” and “▲ Front” move an image or a restyle behind or in front of the objects it overlaps, one at a time; the object it is set against is outlined in green, “Reset” goes back to the default plane. Seen the same way by everyone."]},{"version":"1.0.0","date":"2026-10-14","changes":["New module: images on the map for everyone who has it, since Gather V2 cannot add your own objects. “New image…” places an image anywhere with its size, layer (floor, sorted like objects, above everything), base line and collision; “Restyle an object…” draws an image over a real object, which keeps its collision and seats. Images come from an https URL or are uploaded to the community hub (512 KB max)."]}]},{"id":"auto-away","kind":"module","name":"Auto away","description":"Sets you Away (or Busy, your choice) after a few minutes without keyboard or mouse on your computer, and back to your status on your next input. A conversation or meeting in Gather counts as activity. The same status set by hand stays. Gather desktop app only.","icon":"moon","version":"1.2.0","requires":{},"changelog":[{"version":"1.2.0","date":"2026-10-20","changes":["Never sets you Away or Busy during a conversation or meeting in Gather, even without keyboard or mouse: the minutes start when it ends. The panel says so while you are in one."]},{"version":"1.1.0","date":"2026-10-17","changes":["New look that matches Gather: a switch, Away/Busy as a segmented choice, a minutes field, and your current status on the folded section."]},{"version":"1.0.0","date":"2026-10-16","changes":["New module: after 5 minutes (1 to 120) without keyboard or mouse anywhere on your computer, your status goes to Away (or Busy, your choice), and back to what it was as soon as you use the computer again. Away or Busy set by hand is never changed. Needs the Gather desktop app, which knows the computer's idle time; in a browser tab it stays off."]}]},{"id":"themes","kind":"module","name":"Seasonal themes","description":"Halloween, Christmas and Easter looks for Gather, on by themselves during their season: interface colors and logo, every object lightly decorated (autumn leaves and cobwebs, snow and ornaments, pastels and Easter eggs) and effects over the map. A switch brings back Gather's usual look until the next season. Only on your screen.","icon":"paintbrush","version":"1.0.3","requires":{"map":"1.4.0"},"changelog":[{"version":"1.0.3","date":"2026-11-03","changes":["Objects are decorated again with Gather's new way of loading images (cobwebs and autumn leaves, snow and ornaments, pastels and Easter eggs): 1.0.2 left them with their usual look.","Your avatar no longer disappears when you come back from Away or Do not disturb while a theme is on. Gather had redone its object images in the meantime, and the theme then cut short the redrawing of your avatar; going Away and back again was the only way to see it."]},{"version":"1.0.2","date":"2026-10-28","breaking":true,"notice":"Gather is rolling out a new way of loading its images. With it, older versions of this module could turn every object of the map into a “?” and hide avatars, so they are turned off until you update.","changes":["With Gather's new way of loading images, the map no longer ends up with “?” instead of objects and no avatars.","With this new loading, objects keep Gather's look: the interface colors, the logo and the effects over the map still follow the season."]},{"version":"1.0.1","date":"2026-10-27","changes":["No more errors in the console while another tab of Gather (chat, calendar…) hides the map."]},{"version":"1.0.0","date":"2026-10-22","changes":["New module: Halloween, Christmas and Easter looks. Gather's interface colors and buttons follow the season, and so does its logo (a pumpkin, a snowy logo, bunny ears).","Every object of the catalog is lightly decorated, computed in your browser: autumn leaves, night windows and cobwebs for Halloween; snow, ornaments and frosted windows for Christmas; pastels, flowers and Easter eggs for Easter.","Effects over the map: purple dusk, fog and bats; falling snow; drifting petals.","Each theme turns on by itself during its season: Halloween from Oct 1 to Nov 15, Christmas from Dec 1 to Jan 15, Easter from three weeks before Easter Sunday to two weeks after. Its switch brings back Gather's usual look until the next season, which turns on again. Outside these dates, Gather keeps its usual look."]}]},{"id":"soundboard","kind":"module","name":"Soundboard","description":"Play your own sounds to everyone who hears you in Gather, with or without the mod, while your mic is on. The sound files stay in this browser.","icon":"megaphone","version":"1.0.0","requires":{},"changelog":[{"version":"1.0.0","date":"2026-12-04","changes":["New module: add audio files from your computer (mp3, wav, ogg…, up to 3 MB and 60 s each) and play them with a click. Everyone who hears you hears them too, with or without the mod, and you hear them as well. They are mixed into the audio Gather sends after its noise filter, so it doesn't clean them out.","Only while your mic is on and someone is close enough to hear you; otherwise only you hear the sound, and the panel says why. A volume slider and a Stop button. The files stay in this browser."]}]}]};
+window.__gatherMods.bundleCatalog = {"modules":[{"id":"core","kind":"core","name":"Core","description":"Mods panel, settings, module manager and launcher bridge. Always installed.","icon":"puzzle","version":"1.10.0","requires":{},"changelog":[{"version":"1.10.0","date":"2026-12-10","changes":["New icons for the Background schedule module."]},{"version":"1.9.0","date":"2026-10-27","changes":["The Mods panel no longer reloads when you come back to the map from another tab of Gather (chat, calendar…): it is back right away, as you left it. It no longer shows up in those other tabs.","A new module offers itself once in a window, with its description and an Install button, instead of only a “New” badge in the settings."]},{"version":"1.8.0","date":"2026-10-26","breaking":true,"notice":"Security update: the mod now sends your Gather sign-in token to the community hub only once, to sign in. Older versions sent it every 2 minutes, so they are turned off until you update.","changes":["Your Gather sign-in token is only sent to the community hub once, to sign in: presence pings and install reports now use the hub session.","Hub requests can no longer be redirected by a value left in the page's storage (only a local test hub can replace the community hub).","A malformed answer of the hub can no longer keep the mod from starting."]},{"version":"1.7.0","date":"2026-10-22","changes":["Players running the mod are marked: a halo under their avatar, in Gather's accent color (so it follows Seasonal themes), and a puzzle piece after their name, on the map and in the people list.","While it runs, the mod tells the community hub every 2 minutes, with your Gather account, and learns which online players run it too. Turn off “Show that I use the mod” at the top of ⚙ Settings → Modules to hide yours; you still see the others."]},{"version":"1.6.0","date":"2026-10-17","changes":["New look that matches Gather: the Mods panel lists your modules with their icon, a badge on a folded section tells what is running (“On”, “2 playing”…), and announcements fit in one card.","Settings in three tabs (Modules, What's new, Updates); each module shows its icon, version, features and a switch.","Announcements, mod news and required updates open in a cleaner window; several announcements are read one after the other with “Next”."]},{"version":"1.5.0","date":"2026-10-14","changes":["Announcements: messages from the mod author (maintenance, incident…) open a window once, then stay at the top of the Mods panel until they expire. The core checks for them every 10 minutes."]},{"version":"1.4.0","date":"2026-10-13","notice":"Animations, placed objects and desk objects now survive a new version of the map. Those made on lemlist before its map was republished on Oct 13 were lost: please recreate your animations.","changes":["Mod news: important changes (breaking changes, things to redo) open a “Mod news” window once, when you open Gather or when an update brings them; they also stand out in the changelogs.","Required updates: when a module no longer works without its new version (breaking change), an “Update required” window asks you to update it or disable it, and the module stays off until then. If the core itself is outdated, the whole mod stays off until you update it or turn it off."]},{"version":"1.3.0","date":"2026-10-13","changes":["On first install and after each update, tells the community hub which module versions this install runs, with your Gather account, so the author knows how many installs run which version."]},{"version":"1.2.0","date":"2026-10-09","changes":["Every module has a “Changelog” link in Settings, installed or not.","Turning on a module you don't have asks first: it shows the version, its latest changes and the libraries it brings, then “Install”.","Modules with several features list them under their row: click one to hide it from the panel and turn it off (e.g. Flee mode)."]},{"version":"1.1.2","date":"2026-10-09","changes":["What's new only shows updates to install and the last update you installed; “Show full history” unfolds the rest."]},{"version":"1.1.1","date":"2026-10-09","changes":["Settings tell you in red when the launcher is no longer running, instead of showing stale information and settings that do nothing.","What's new highlights the changes of the last update you installed, until the module's next update."]},{"version":"1.1.0","date":"2026-10-09","changes":["What's new and Review updates highlight what you haven't installed yet in green.","“New” and “Update” badges are green; a module being uninstalled or no longer published is shown in red.","A module that is no longer published gets an “Uninstall” button instead of a note pointing to the launcher settings file.","Changelog lines starting with “Removed:” are shown in red."]},{"version":"1.0.0","date":"2026-10-08","changes":["The mod is split into modules: pick the features you want in ⚙ Settings, only their code runs and gets updated.","New modules show up in Settings with a “New” badge and are never installed automatically.","“What's new” lists the changelog of your modules; “Review updates” shows it next to the exact code diff."]}]},{"id":"map","kind":"lib","name":"Map helpers","description":"Shared map object helpers.","version":"1.5.0","requires":{},"changelog":[{"version":"1.5.0","date":"2026-10-26","changes":["Imported and community hub desks and constructions get the hub's limits: 200 objects, 5 nesting levels, positions within 100 tiles, names of 40 characters."]},{"version":"1.4.0","date":"2026-10-21","changes":["Animations share one frame loop: 30 fps while Gather's window has the focus, 7 while it shows without it (like Gather itself), none while it is hidden or minimized. It runs on a timer instead of every screen refresh, and skips the frames Gather already draws by itself."]},{"version":"1.3.1","date":"2026-10-21","changes":["Anchors for what the mod places on the map: references to objects spread over it, and the shift most of those still there agree on after a new version of the map."]},{"version":"1.3.0","date":"2026-10-15","changes":["Virtual objects: images drawn by a module (Custom objects) can be found, referenced and named like map objects."]},{"version":"1.2.0","date":"2026-10-13","changes":["Stable references to objects (Gather's hashIdentifier, plus type and position), so what the mod tracks survives a new version of the map."]},{"version":"1.1.0","date":"2026-10-08","changes":["Can force Gather to redraw the map, which it otherwise only does when something changes.","Box selection toggles objects, like a click."]},{"version":"1.0.0","date":"2026-10-08","changes":["Initial version."]}]},{"id":"map-pick","kind":"lib","name":"Map picking","description":"Shared object selection on the map (click, box, scroll to cycle).","version":"1.3.0","requires":{"map":"1.3.0"},"changelog":[{"version":"1.3.0","date":"2026-10-17","changes":["Map tooltips look like Gather's (dark, with a 2/3 counter) and the box selection uses the space's accent color."]},{"version":"1.2.0","date":"2026-10-15","changes":["A selection can include custom objects (animations, bulk delete), picked by their visible pixels and stacked by their plane."]},{"version":"1.1.0","date":"2026-10-14","changes":["A selection session can name the hovered object its own way and draw more than outlines (lines between objects)."]},{"version":"1.0.1","date":"2026-10-08","changes":["Selection outlines show up and go away immediately, even when started or stopped from the panel.","The yellow hover outline follows the object named in the tooltip, even between close objects."]},{"version":"1.0.0","date":"2026-10-08","changes":["Initial version."]}]},{"id":"previews","kind":"lib","name":"Previews","description":"Shared outfit and object previews.","version":"1.1.0","requires":{},"changelog":[{"version":"1.1.0","date":"2026-10-17","changes":["Hover previews are a floating card that follows Gather's light or dark theme."]},{"version":"1.0.0","date":"2026-10-08","changes":["Initial version."]}]},{"id":"placements","kind":"lib","name":"Placements journal","description":"Shared journal of the objects placed with the mod.","version":"1.1.0","requires":{"map":"1.2.0"},"changelog":[{"version":"1.1.0","date":"2026-10-13","changes":["Placements are kept per floor with stable references, so they survive a new version of the map."]},{"version":"1.0.0","date":"2026-10-08","changes":["Initial version."]}]},{"id":"jobs","kind":"lib","name":"Job queue","description":"Shared queue that runs map edits one after the other, in click order.","version":"1.0.0","requires":{},"changelog":[{"version":"1.0.0","date":"2026-10-09","changes":["Initial version."]}]},{"id":"motion","kind":"lib","name":"Motion","description":"Shared math of path animations: steps, shapes, easings, formulas, block or per-object movement.","version":"1.0.0","requires":{},"changelog":[{"version":"1.0.0","date":"2026-10-15","changes":["Initial version."]}]},{"id":"hub-api","kind":"lib","name":"Hub API","description":"Shared requests to the community hub, signed in with your Gather account.","version":"1.4.0","requires":{},"changelog":[{"version":"1.4.0","date":"2026-10-26","changes":["Uses the core's hub session, shared with presence pings and install reports."]},{"version":"1.3.0","date":"2026-10-13","changes":["Tells the hub which module versions are running, so it can ask for a required update."]},{"version":"1.2.0","date":"2026-10-13","changes":["Uses the core's hub address and Gather sign-in, shared with install reports."]},{"version":"1.1.0","date":"2026-10-12","changes":["Signs in to the hub with your Gather account: what you publish belongs to the account, from the app and the browser alike. Only the Gather account id is kept by the hub."]},{"version":"1.0.0","date":"2026-10-09","changes":["Initial version."]}]},{"id":"teleport","kind":"module","name":"Teleport","description":"Teleport mode (every “Go to” and double-click teleports), TP to your desk, TP to players and saved locations.","icon":"zap","version":"1.3.0","requires":{"map":"1.2.0"},"changelog":[{"version":"1.3.0","date":"2026-10-17","changes":["New look that matches Gather: Teleport mode is a switch, players have avatars, teleport and delete buttons appear on hover, and “On” shows on the folded section."]},{"version":"1.2.0","date":"2026-10-13","changes":["Saved locations follow the map when an admin publishes a new version that shifts it (locations saved before this version don't move)."]},{"version":"1.1.0","date":"2026-10-09","changes":["Teleport mode, TP to my desk, Players and Saved locations can each be hidden in Settings (a hidden Teleport mode is off)."]},{"version":"1.0.0","date":"2026-10-08","changes":["Teleport mode, TP to desk, TP to players and saved locations, now in one module."]}]},{"id":"fun","kind":"module","name":"Fun","description":"Gimmicks. Flee mode: keep your distance from a chosen player. Animations: make objects follow a path of steps (lines, waves, arcs, orbits, formulas) with easings, pauses and turns, seen by everyone with this module.","icon":"sparkles","version":"1.12.0","requires":{"map":"1.4.0","map-pick":"1.2.0","hub-api":"1.1.0","motion":"1.0.0"},"changelog":[{"version":"1.12.0","date":"2026-10-27","changes":["“Close the loop” in the animation studio: a last step goes from the last point back to where the path starts, as if you put a last point on the start. With Loop, the objects go round: three points in a U make a square. Points you add afterwards go before it, and older versions play it the same."]},{"version":"1.11.0","date":"2026-10-26","changes":["Only your own animations saved before stable references (or those you have the key of) are moved to the floor; the others wait for their author."]},{"version":"1.10.0","date":"2026-10-21","changes":["Animations use less CPU: the map is no longer drawn twice per frame (30 fps while Gather's window has the focus), drops to 7 fps without the focus like Gather itself, and stops while the window is hidden or minimized."]},{"version":"1.9.1","date":"2026-10-21","changes":["Back and forth and wave animations follow the map when a new version of it shifts everything: their end point stayed where it was, so the objects went to the wrong place. Orbits and path animations already followed."]},{"version":"1.9.0","date":"2026-10-17","changes":["New look that matches Gather: avatars and a footprints button to flee, play/pause icons on your animations with edit and delete on hover, and an eye to hide or show the others' animations.","Cleaner animation studio: segmented choices, fields with units, step actions as icons, a round play button and Save at the bottom.","The folded section shows “Fleeing” or how many of your animations are playing."]},{"version":"1.8.0","date":"2026-10-16","changes":["Studio steps: ↑ ↓ change the order the points are reached in, ⧉ duplicates a step (the copy makes the same move again from where it ends).","The others' animations on the map are listed under yours, with their author: “Hide” stops showing one on your screen only (“Show” brings it back)."]},{"version":"1.7.1","date":"2026-10-16","changes":["Saving (or closing the studio) while adding points or selecting objects no longer leaves the studio stuck on “Saving…”: the animation was saved, the window just did not close."]},{"version":"1.7.0","date":"2026-10-15","changes":["Animation studio: a floating window where an animation is a path of steps, drawn on the map with numbered points to drag. Each step has its shape (line, wave, arc, orbit, or your own x(t) and y(t) formulas), easing (smooth, overshoot, bounce, elastic, or your own f(t)), duration, pause and turn.","The selection moves as one block (it turns as one piece, around its center) or each object on its own, one after the other with a stagger (selection order, left to right, top to bottom or random). At the end, the path loops, plays back (ping-pong) or stops.","Preview with play, pause and a timeline. What sits on an object moves and turns with it.","Earlier animations keep playing; ✎ opens them in the studio and saves them as paths. Mods before Fun 1.7.0 don't show path animations."]},{"version":"1.6.0","date":"2026-10-15","changes":["Animate custom objects: select them like other objects (alone or with real objects) in New animation or ✎."]},{"version":"1.5.0","date":"2026-10-14","changes":["Edit your animations (✎): objects, movement, point, speed and name. The preview replaces the animation until you save, then it restarts for everyone."]},{"version":"1.4.0","date":"2026-10-13","changes":["Animations survive a new version of the map: they belong to the floor and find their objects again, even if the map moved. Existing animations are converted the first time someone with this version opens their map."]},{"version":"1.3.0","date":"2026-10-12","changes":["Your animations belong to your Gather account: start, stop or delete them from the app or the browser. Those you created before are moved to your account when you open their map."]},{"version":"1.2.0","date":"2026-10-09","changes":["Flee mode and Animations can each be hidden in Settings; a hidden one is turned off (hidden animations are no longer fetched nor played).","The animation list only shows yours; the others' still play on the map."]},{"version":"1.1.0","date":"2026-10-09","changes":["Animations: select objects, make them orbit around a point or move back and forth in a straight line or along a wave, with a live preview, then save.","Everyone on the map who has this module sees your animations, in sync; only you can start, stop or delete yours.","Nothing is sent to Gather's server: objects only move on screen, and the map is redrawn at 30 fps at most while an animation runs."]},{"version":"1.0.0","date":"2026-10-08","changes":["Flee mode moves here from the player list."]}]},{"id":"build","kind":"module","name":"Build","description":"Free placement in the build tool, “Place on…” to put objects on any other object, and bulk delete (click or drag a box to select).","icon":"hammer","version":"1.6.0","requires":{"map":"1.3.0","map-pick":"1.2.0","placements":"1.0.0","jobs":"1.0.0"},"changelog":[{"version":"1.6.0","date":"2026-10-17","changes":["New look that matches Gather: Free placement is a switch; Place on…, Show linked objects and Bulk delete… light up while active, with their status and Cancel right under them."]},{"version":"1.5.0","date":"2026-10-15","changes":["Bulk delete also selects and deletes custom objects."]},{"version":"1.4.0","date":"2026-10-14","changes":["Show linked objects…: outlines what sits on what (Place on…, tables, shelves), supports in green and objects on them in cyan, each joined to its support; hover tells what an object is on, click an object to see only its group."]},{"version":"1.3.0","date":"2026-10-09","changes":["Free placement, Place on… and Bulk delete can each be hidden in Settings (a hidden Free placement is off)."]},{"version":"1.2.0","date":"2026-10-09","changes":["Place on… and bulk delete no longer wait for the previous one to finish: start the next one right away, it is queued."]},{"version":"1.1.0","date":"2026-10-08","changes":["Objects moved with Place on… are listed in Placed objects.","Dragging a box over already selected objects deselects them, like a click."]},{"version":"1.0.0","date":"2026-10-08","changes":["Free placement, Place on… and bulk delete, now in one module."]}]},{"id":"outfits","kind":"module","name":"Outfits","description":"Save and apply outfits, including “No outfit” and “Invisible”.","icon":"shirt","version":"1.2.0","requires":{"previews":"1.0.0"},"changelog":[{"version":"1.2.0","date":"2026-10-26","changes":["Imported and community hub outfits get the hub's limits: wearable ids only, names of 40 characters."]},{"version":"1.1.0","date":"2026-10-17","changes":["New look that matches Gather: name and Save in one field, icons for No outfit, Invisible and your outfits, publish and delete on hover."]},{"version":"1.0.0","date":"2026-10-08","changes":["Outfit presets as a module."]}]},{"id":"desks","kind":"module","name":"Desks","description":"Save and swap your desk decoration, and pick which objects belong to your desk.","icon":"lamp-desk","version":"1.5.0","requires":{"map":"1.5.0","map-pick":"1.0.0","previews":"1.0.0","placements":"1.1.0","jobs":"1.0.0"},"changelog":[{"version":"1.5.0","date":"2026-10-26","changes":["Imported and community hub desks get the hub's limits (200 objects, positions within 100 tiles); an empty desk is refused."]},{"version":"1.4.0","date":"2026-10-17","changes":["New look that matches Gather: picking desk objects is a switch that shows how many objects your desk has, with Reset next to it; publish and delete appear on hover."]},{"version":"1.3.0","date":"2026-10-13","changes":["The objects picked for your desk survive a new version of the map."]},{"version":"1.2.0","date":"2026-10-09","changes":["Picking another desk while one is being applied stops it and applies the new one; “↩ Previous desk” still brings back the desk you had before the first one."]},{"version":"1.1.0","date":"2026-10-08","changes":["Objects added by a desk preset are listed in Placed objects.","Dragging a box over desk objects already picked removes them, like a click."]},{"version":"1.0.0","date":"2026-10-08","changes":["Desk presets as a module."]}]},{"id":"constructions","kind":"module","name":"Constructions","description":"Save a group of objects and place it anywhere on the map in one click.","icon":"boxes","version":"1.4.0","requires":{"map":"1.5.0","map-pick":"1.0.0","previews":"1.0.0","placements":"1.0.0","jobs":"1.0.0"},"changelog":[{"version":"1.4.0","date":"2026-10-26","changes":["Imported and community hub constructions get the hub's limits (200 objects, positions within 100 tiles); an empty one is refused."]},{"version":"1.3.0","date":"2026-10-17","changes":["New look that matches Gather: New and Remove last side by side, the object count of each construction, publish and delete on hover."]},{"version":"1.2.0","date":"2026-10-09","changes":["Place several constructions and click “↶ Delete last” several times without waiting: each action is queued and runs in order."]},{"version":"1.1.0","date":"2026-10-08","changes":["“↶ Undo” becomes “↶ Delete last”, using the shared journal of placed objects (keeps your history).","Dragging a box over already selected objects deselects them, like a click."]},{"version":"1.0.0","date":"2026-10-08","changes":["Constructions as a module."]}]},{"id":"placed","kind":"module","name":"Placed objects","description":"Everything you placed with the mod on this map (constructions, desk presets, Place on…): delete the last one, any of them, or all.","icon":"history","version":"1.3.0","requires":{"map":"1.2.0","placements":"1.1.0","jobs":"1.0.0"},"changelog":[{"version":"1.3.0","date":"2026-10-17","changes":["New look that matches Gather: a Remove last button, Delete all asks in a red card with the count, and each placement shows its kind, size and date."]},{"version":"1.2.0","date":"2026-10-13","changes":["Placed objects are listed per floor and survive a new version of the map."]},{"version":"1.1.0","date":"2026-10-09","changes":["Deletions no longer wait for the previous one: click several ✕ or “↶ Delete last” in a row, they are queued and run in order."]},{"version":"1.0.0","date":"2026-10-08","changes":["New module: list what the mod placed on this map, hover to see it, delete the last placement, any of them, or all (everything is outlined in red before you confirm)."]}]},{"id":"share","kind":"module","name":"Share presets","description":"Export and import the presets of your installed modules as JSON.","icon":"share-2","version":"1.1.0","requires":{},"changelog":[{"version":"1.1.0","date":"2026-10-17","changes":["New look that matches Gather: Export, Import and Paste buttons with icons, and a clear success or error message."]},{"version":"1.0.0","date":"2026-10-08","changes":["Export and import only cover the preset modules you have installed."]}]},{"id":"hub","kind":"module","name":"Community hub","description":"Browse, preview, add and publish presets shared by others.","icon":"globe","version":"1.2.0","requires":{"previews":"1.0.0","hub-api":"1.1.0"},"changelog":[{"version":"1.2.0","date":"2026-10-17","changes":["New look that matches Gather: a larger browse window with search, a type switch, refresh, and preset cards with Add."]},{"version":"1.1.0","date":"2026-10-12","changes":["Your published presets belong to your Gather account: delete them from the app or the browser. Those you published before are moved to your account the next time you open the hub."]},{"version":"1.0.1","date":"2026-10-09","changes":["Hub requests go through the shared hub library, also used by animations."]},{"version":"1.0.0","date":"2026-10-08","changes":["Hub tabs follow your installed preset modules."]}]},{"id":"custom","kind":"module","name":"Custom objects","description":"Your own images on the map, seen by everyone with this module: anywhere (size, layer, base line, collision) or over a real object to restyle it.","icon":"image","version":"1.10.0","requires":{"map":"1.4.0","map-pick":"1.2.0","hub-api":"1.3.0"},"changelog":[{"version":"1.10.0","date":"2026-10-27","changes":["Move your images in one gesture: hold Alt and drag one on the map, or click its move button in the list, then where it goes. It is saved as soon as it lands, without opening the editor; Esc cancels."]},{"version":"1.9.0","date":"2026-10-26","changes":["Images are loaded without cookies nor referrer, and those over 8 MB or 16 megapixels are refused before they are decoded, so one image can't freeze Gather.","Image URLs can no longer change the look of the list of your custom objects."]},{"version":"1.8.0","date":"2026-10-21","changes":["Animated images use less CPU: up to 30 fps while Gather's window has the focus, 7 while it shows without it, and they stop while it is hidden or minimized."]},{"version":"1.7.1","date":"2026-10-21","changes":["Images follow the map when an admin publishes a new version that shifts everything (Gather trims the map to its content): each keeps references to 5 objects spread over the map and moves by what most of them moved, so a deleted or moved object doesn't matter. They are set when you place, move or copy an image; images placed before get them the first time their owner opens their map with this version."]},{"version":"1.7.0","date":"2026-10-17","changes":["New look that matches Gather: an editor card with property rows, a Collision switch and a Back/Front control, image thumbnails in the list and icon actions on hover."]},{"version":"1.6.0","date":"2026-10-16","changes":["Images and restyles are hidden in Gather's simplified view (zoomed out), like the map's own objects, and come back with the full view."]},{"version":"1.5.0","date":"2026-10-16","changes":["Hover one of your images in the list to see it outlined in red on the map, even while an animation moves it."]},{"version":"1.4.0","date":"2026-10-15","changes":["Images and restyles turn with Fun 1.7.0 animations, around the middle of their base line (images) or with the object they restyle."]},{"version":"1.3.0","date":"2026-10-15","changes":["Animated GIFs (and animated WebP or PNG) play on the map, for images and restyles, in sync for everyone. Very long or very large animations (over 300 frames or 16 million pixels in all) stay still on their first frame."]},{"version":"1.2.0","date":"2026-10-15","changes":["Place copies (＋): images follow the pointer and every click places one more, like a Gather object; for a restyle, every clicked object gets the same image. Esc to stop.","Placed images behave like map objects: Fun animates them and Bulk delete deletes them."]},{"version":"1.1.0","date":"2026-10-15","changes":["Plane: “▼ Back” and “▲ Front” move an image or a restyle behind or in front of the objects it overlaps, one at a time; the object it is set against is outlined in green, “Reset” goes back to the default plane. Seen the same way by everyone."]},{"version":"1.0.0","date":"2026-10-14","changes":["New module: images on the map for everyone who has it, since Gather V2 cannot add your own objects. “New image…” places an image anywhere with its size, layer (floor, sorted like objects, above everything), base line and collision; “Restyle an object…” draws an image over a real object, which keeps its collision and seats. Images come from an https URL or are uploaded to the community hub (512 KB max)."]}]},{"id":"auto-away","kind":"module","name":"Auto away","description":"Sets you Away (or Busy, your choice) after a few minutes without keyboard or mouse on your computer, and back to your status on your next input. A conversation or meeting in Gather counts as activity. The same status set by hand stays. Gather desktop app only.","icon":"moon","version":"1.2.0","requires":{},"changelog":[{"version":"1.2.0","date":"2026-10-20","changes":["Never sets you Away or Busy during a conversation or meeting in Gather, even without keyboard or mouse: the minutes start when it ends. The panel says so while you are in one."]},{"version":"1.1.0","date":"2026-10-17","changes":["New look that matches Gather: a switch, Away/Busy as a segmented choice, a minutes field, and your current status on the folded section."]},{"version":"1.0.0","date":"2026-10-16","changes":["New module: after 5 minutes (1 to 120) without keyboard or mouse anywhere on your computer, your status goes to Away (or Busy, your choice), and back to what it was as soon as you use the computer again. Away or Busy set by hand is never changed. Needs the Gather desktop app, which knows the computer's idle time; in a browser tab it stays off."]}]},{"id":"themes","kind":"module","name":"Seasonal themes","description":"Halloween, Christmas and Easter looks for Gather, on by themselves during their season: interface colors and logo, every object lightly decorated (autumn leaves and cobwebs, snow and ornaments, pastels and Easter eggs) and effects over the map. A switch brings back Gather's usual look until the next season. Only on your screen.","icon":"paintbrush","version":"1.0.3","requires":{"map":"1.4.0"},"changelog":[{"version":"1.0.3","date":"2026-11-03","changes":["Objects are decorated again with Gather's new way of loading images (cobwebs and autumn leaves, snow and ornaments, pastels and Easter eggs): 1.0.2 left them with their usual look.","Your avatar no longer disappears when you come back from Away or Do not disturb while a theme is on. Gather had redone its object images in the meantime, and the theme then cut short the redrawing of your avatar; going Away and back again was the only way to see it."]},{"version":"1.0.2","date":"2026-10-28","breaking":true,"notice":"Gather is rolling out a new way of loading its images. With it, older versions of this module could turn every object of the map into a “?” and hide avatars, so they are turned off until you update.","changes":["With Gather's new way of loading images, the map no longer ends up with “?” instead of objects and no avatars.","With this new loading, objects keep Gather's look: the interface colors, the logo and the effects over the map still follow the season."]},{"version":"1.0.1","date":"2026-10-27","changes":["No more errors in the console while another tab of Gather (chat, calendar…) hides the map."]},{"version":"1.0.0","date":"2026-10-22","changes":["New module: Halloween, Christmas and Easter looks. Gather's interface colors and buttons follow the season, and so does its logo (a pumpkin, a snowy logo, bunny ears).","Every object of the catalog is lightly decorated, computed in your browser: autumn leaves, night windows and cobwebs for Halloween; snow, ornaments and frosted windows for Christmas; pastels, flowers and Easter eggs for Easter.","Effects over the map: purple dusk, fog and bats; falling snow; drifting petals.","Each theme turns on by itself during its season: Halloween from Oct 1 to Nov 15, Christmas from Dec 1 to Jan 15, Easter from three weeks before Easter Sunday to two weeks after. Its switch brings back Gather's usual look until the next season, which turns on again. Outside these dates, Gather keeps its usual look."]}]},{"id":"soundboard","kind":"module","name":"Soundboard","description":"Play your own sounds to everyone who hears you in Gather, with or without the mod, while your mic is on. The sound files stay in this browser.","icon":"megaphone","version":"1.0.0","requires":{},"changelog":[{"version":"1.0.0","date":"2026-12-04","changes":["New module: add audio files from your computer (mp3, wav, ogg…, up to 3 MB and 60 s each) and play them with a click. Everyone who hears you hears them too, with or without the mod, and you hear them as well. They are mixed into the audio Gather sends after its noise filter, so it doesn't clean them out.","Only while your mic is on and someone is close enough to hear you; otherwise only you hear the sound, and the panel says why. A volume slider and a Stop button. The files stay in this browser."]}]},{"id":"background-schedule","kind":"module","name":"Background schedule","description":"Switches your camera background at the times you set, e.g. a day version from 08:00 and a night version from 17:00, or plays several in turn every few seconds, like a GIF made of your images. Any number of times, each with your uploads, Gather's images, blur or none. Everyone sees it, with or without the mod. A background picked by hand in Gather stays until the next switch.","icon":"sun-moon","version":"1.0.0","requires":{},"changelog":[{"version":"1.0.0","date":"2026-12-10","changes":["New module: switch your camera background at the times you set (a day version from 08:00, a night version from 17:00…). Add as many times as you want, each with one of your backgrounds: your uploads, Gather's images, blur or none.","Slideshows: a time can play several backgrounds in turn, every second or every few minutes, until the next time, like a GIF made of your images. It plays while your camera is on, and its frames are neither saved in Gather's settings nor sent to its analytics.","It switches when a time comes, even during a call, and catches up when Gather opens or your computer wakes. A background picked by hand in Gather stays until the next switch."]}]}]};
 // Map library: object helpers, snapshots, stable object references and
 // screen/world geometry shared by the modules that work on the map.
 window.__gatherMods.define("map", (ctx) => {
@@ -8940,6 +8943,453 @@ window.__gatherMods.define("soundboard", (ctx) => {
         writeJson(SETTINGS_KEY, settings);
         if (audio) audio.bus.gain.value = settings.volume;
       });
+      renderList();
+    },
+  });
+});
+
+// Background schedule: switches your camera background at the times you set
+// (a day version from 08:00, a night version from 17:00…), or plays several
+// backgrounds in turn, every few seconds, until the next time. Everyone sees
+// it, with or without the mod. A time slot starts the way Gather's own picker
+// does (avSettings.setVideoEffect, which Gather saves and reports to its
+// analytics); a slideshow's next frames only set avSettings.videoEffect, which
+// Gather's camera pipeline follows, so they are neither saved nor reported.
+// A background picked by hand in Gather stays until the next time. Slots keep
+// the background's id, not its URL: the URLs of uploaded images are signed for
+// a day, and Gather renews them.
+window.__gatherMods.define("background-schedule", (ctx) => {
+  const { GD, escapeHtml, readJson, writeJson } = ctx;
+  const SETTINGS_KEY = "gathermodv2:backgroundSchedule";
+  // The slot start (day and slot) already applied, so a reload or a background
+  // picked by hand in the meantime doesn't trigger it again.
+  const APPLIED_KEY = "gathermodv2:backgroundScheduleApplied";
+  const TIME_RE = /^([01]\d|2[0-3]):[0-5]\d$/;
+  const DEFAULT_TIMES = ["08:00", "17:00"];
+  // Seconds between two backgrounds of a slideshow.
+  const EVERY = { min: 0.5, max: 3600, default: 1 };
+  const NONE = "None";
+  const BLUR = "Blur";
+  const CUSTOM = "CustomImage";
+  const DEFAULT = "DefaultImage";
+  const FOREGROUND_ONLY = "ForegroundOnly";
+
+  const av = () => GD().Repos.avSettings;
+  const cameraOn = () => GD().Repos.localMediaSelfInfo?.ownVideoEnabled === true;
+  // Gather's choices: its own images, then the ones uploaded in this space.
+  function backgrounds() {
+    try {
+      return av().virtualBackgrounds ?? [];
+    } catch {
+      return [];
+    }
+  }
+  // A background as the slots keep it: null for none, { type } for blur,
+  // { type, fileId } for an image. Gather turns "None" into ForegroundOnly
+  // when its smoothing is on.
+  function toRef(effect) {
+    if (!effect || effect.type === FOREGROUND_ONLY) return null;
+    if (effect.type === BLUR) return { type: BLUR };
+    return { type: effect.type, fileId: effect.fileId };
+  }
+  const sameRef = (a, b) => (a?.type ?? NONE) === (b?.type ?? NONE) && a?.fileId === b?.fileId;
+  const newId = () => Math.random().toString(36).slice(2, 10);
+  const validEvery = (s) => Number.isFinite(s) && s >= EVERY.min && s <= EVERY.max;
+
+  // A slot shows its frames in turn, every `every` seconds; one frame is a
+  // plain background. Slots saved before slideshows had a single `ref`.
+  function cleanSlot(s) {
+    if (!s || !TIME_RE.test(s.time)) return null;
+    const frames = Array.isArray(s.frames) && s.frames.length ? s.frames : [s.ref ?? null];
+    const every = Number(s.every);
+    return { id: s.id || newId(), time: s.time, frames, every: validEvery(every) ? every : EVERY.default };
+  }
+  const stored = readJson(SETTINGS_KEY, null);
+  const settings = {
+    enabled: stored?.enabled ?? true,
+    // First start: two slots with the current background, to change.
+    slots: Array.isArray(stored?.slots)
+      ? stored.slots.map(cleanSlot).filter(Boolean)
+      : DEFAULT_TIMES.map((time) => cleanSlot({ time, frames: [toRef(av().videoEffect)] })),
+  };
+  const save = () => writeJson(SETTINGS_KEY, settings);
+  save();
+
+  // ===================
+  // Schedule
+  // ===================
+  const minutes = (time) => Number(time.slice(0, 2)) * 60 + Number(time.slice(3));
+  const sorted = () => settings.slots.slice().sort((a, b) => minutes(a.time) - minutes(b.time));
+  const dayKey = (d) =>
+    `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  // The slot running now (before the first time of the day, it is the last
+  // slot of the day before) and the next one. At equal times the slot listed
+  // last wins.
+  function current(now = new Date()) {
+    const slots = sorted();
+    if (!slots.length) return null;
+    const nowMinutes = now.getHours() * 60 + now.getMinutes();
+    let index = slots.findLastIndex((s) => minutes(s.time) <= nowMinutes);
+    const day = new Date(now);
+    if (index === -1) {
+      index = slots.length - 1;
+      day.setDate(day.getDate() - 1);
+    }
+    const slot = slots[index];
+    return { slot, next: slots[(index + 1) % slots.length], key: `${dayKey(day)}|${slot.id}` };
+  }
+
+  // The effect to give Gather for a background, or why it can't yet.
+  function resolve(ref) {
+    if (!ref) return { effect: undefined };
+    if (ref.type === BLUR) return { effect: { type: BLUR } };
+    const found = backgrounds().find((b) => b.type === ref.type && b.fileId === ref.fileId);
+    if (!found) return { missing: true };
+    // An uploaded image has no URL until Gather has fetched it.
+    if (!found.imageUrl) return { loading: true };
+    return { effect: { ...found } };
+  }
+  // The background a slot shows now: in a slideshow, the frame due (frames
+  // follow the clock), or the next one that is ready.
+  function due(slot) {
+    const count = slot.frames.length;
+    const first = count > 1 ? Math.floor(Date.now() / (slot.every * 1000)) % count : 0;
+    let loading = false;
+    for (let i = 0; i < count; i++) {
+      const ref = slot.frames[(first + i) % count];
+      const found = resolve(ref);
+      if ("effect" in found) return { ref, effect: found.effect };
+      loading ||= found.loading;
+    }
+    return loading ? { loading } : { missing: true };
+  }
+  const isFrame = (slot, effect) => slot.frames.some((f) => sameRef(f, toRef(effect)));
+
+  let problem = "";
+  // A slot starting: its background through Gather's own setter.
+  function check() {
+    problem = "";
+    if (!settings.enabled) return;
+    const now = current();
+    if (!now || localStorage.getItem(APPLIED_KEY) === now.key) return;
+    const target = due(now.slot);
+    if (target.missing) {
+      problem =
+        now.slot.frames.length > 1
+          ? `The backgrounds of ${now.slot.time} are no longer among yours: pick others.`
+          : `${label(now.slot.frames[0])} is no longer among your backgrounds: pick another one for ${now.slot.time}.`;
+      return;
+    }
+    if (target.loading) return;
+    try {
+      if (!isFrame(now.slot, av().videoEffect)) av().setVideoEffect(target.effect);
+      localStorage.setItem(APPLIED_KEY, now.key);
+    } catch (e) {
+      problem = "Could not change your background: " + (e?.message || e);
+    }
+  }
+
+  // The slideshow of the slot running now, once started, and why it is paused:
+  // "camera" while the camera is off (nobody sees it), "picked" when a
+  // background outside the slideshow was picked in Gather (until the next time).
+  function slideshow() {
+    if (!settings.enabled) return null;
+    const now = current();
+    if (!now || now.slot.frames.length < 2 || localStorage.getItem(APPLIED_KEY) !== now.key)
+      return null;
+    const paused = !isFrame(now.slot, av().videoEffect) ? "picked" : cameraOn() ? "" : "camera";
+    return { slot: now.slot, paused };
+  }
+  let frameTimer = 0;
+  function animate() {
+    clearTimeout(frameTimer);
+    frameTimer = 0;
+    const show = slideshow();
+    if (!show || show.paused) return;
+    const target = due(show.slot);
+    if ("ref" in target && !sameRef(toRef(av().videoEffect), target.ref)) {
+      try {
+        // What setVideoEffect does with "None" while smoothing is on.
+        av().videoEffect =
+          target.effect ?? (av().smoothingEnabled ? { type: FOREGROUND_ONLY } : undefined);
+      } catch (e) {
+        console.error("[GatherMods] background-schedule", e);
+        return;
+      }
+    }
+    // Wakes on the next frame boundary of the clock, so frames don't drift.
+    const ms = show.slot.every * 1000;
+    frameTimer = setTimeout(animate, ms - (Date.now() % ms) + 10);
+  }
+  ctx.onCleanup(() => clearTimeout(frameTimer));
+  // A paused slideshow plays again within a tick (camera turned on).
+  ctx.onTick(() => {
+    check();
+    if (!frameTimer) animate();
+    renderStatus();
+  });
+
+  // Applies the slot running now again if an edit changed it or its
+  // backgrounds, as if it had just started. Other edits leave it as it is.
+  function edit(change) {
+    const signature = () => {
+      const now = current();
+      return now ? now.key + JSON.stringify(now.slot.frames) : "";
+    };
+    const before = signature();
+    change();
+    save();
+    if (signature() !== before) localStorage.removeItem(APPLIED_KEY);
+    check();
+    animate();
+  }
+
+  // ===================
+  // Panel
+  // ===================
+  function label(ref) {
+    if (!ref) return NONE;
+    if (ref.type === BLUR) return BLUR;
+    const list = backgrounds();
+    if (ref.type === CUSTOM) {
+      const index = list.filter((b) => b.type === CUSTOM).findIndex((b) => b.fileId === ref.fileId);
+      return index === -1 ? "Deleted image" : `Your image ${index + 1}`;
+    }
+    const found = list.find((b) => b.type === ref.type && b.fileId === ref.fileId);
+    return found ? String(found.name ?? found.fileId).replace(/_/g, " ") : "Unknown background";
+  }
+  const seconds = (s) => `${s} s`;
+  const shortLabel = (slot) =>
+    slot.frames.length > 1 ? `Slideshow · ${seconds(slot.every)}` : label(slot.frames[0]);
+  const describe = (slot) =>
+    slot.frames.length > 1
+      ? `a slideshow of ${slot.frames.length} backgrounds, every ${seconds(slot.every)}`
+      : label(slot.frames[0]);
+  // The picker's tiles load as they scroll into view (Gather has about 50 images).
+  function tile(ref, extra = "", lazy = false, badge = "") {
+    const url = ref?.type === CUSTOM || ref?.type === DEFAULT ? resolve(ref).effect?.imageUrl : "";
+    const inner = url
+      ? `<img src="${escapeHtml(url)}" alt=""${lazy ? ' loading="lazy"' : ""} />`
+      : `<span>${ref?.type === BLUR ? BLUR : ref ? "…" : NONE}</span>`;
+    return `<span class="gm-bs-tile${ref?.type === BLUR ? " gm-bs-blur" : ""}${extra}">${inner}${badge}</span>`;
+  }
+
+  let root = null;
+  let picking = null;
+  let slideshowMode = false;
+  function statusText() {
+    if (problem) return problem;
+    if (!settings.slots.length) return "Add a time to switch your camera background.";
+    if (!settings.enabled) return "Off: your background stays as it is.";
+    const now = current();
+    const show = slideshow();
+    const pause =
+      show?.paused === "camera"
+        ? " Paused while your camera is off."
+        : show?.paused === "picked"
+          ? " Stopped: you picked another background in Gather."
+          : "";
+    const next = now.next === now.slot ? "" : ` Next: ${describe(now.next)} at ${now.next.time}.`;
+    return `Now: ${describe(now.slot)} since ${now.slot.time}.${pause}${next} A background picked in Gather stays until the next switch.`;
+  }
+  function renderStatus() {
+    if (!root?.isConnected) return;
+    const note = root.querySelector("#gm-bs-status");
+    const text = statusText();
+    if (note.textContent !== text) note.textContent = text;
+    note.parentElement.classList.toggle("gm-err", !!problem);
+    const active = settings.enabled ? current()?.slot.id : null;
+    root.querySelectorAll(".gm-bs-slot").forEach((row) => {
+      row.classList.toggle("is-on", row.dataset.id === active);
+    });
+  }
+  function renderPicker(slot) {
+    const list = backgrounds();
+    // One background: the slot's own is outlined. Slideshow: its frames are
+    // outlined and numbered in playing order.
+    const choice = (ref, title) => {
+      const order = slot.frames.findIndex((f) => sameRef(f, ref));
+      const on = slideshowMode ? order !== -1 : slot.frames.length === 1 && order === 0;
+      const badge =
+        slideshowMode && order !== -1 ? `<span class="gm-bs-order">${order + 1}</span>` : "";
+      return `<button class="gm-bs-choice" data-ref="${escapeHtml(JSON.stringify(ref))}" title="${escapeHtml(title)}">${tile(ref, on ? " on" : "", true, badge)}</button>`;
+    };
+    const customs = list.filter((b) => b.type === CUSTOM);
+    const defaults = list.filter((b) => b.type === DEFAULT);
+    return `<div class="gm-bs-picker" data-slot="${escapeHtml(slot.id)}">
+      <div class="gm-seg" id="gm-bs-mode"><button data-mode="one" class="${slideshowMode ? "" : "on"}">One background</button><button data-mode="slideshow" class="${slideshowMode ? "on" : ""}">Slideshow</button></div>
+      ${
+        slideshowMode
+          ? `<div class="gm-prop"><span>Change every</span><label class="gm-field"><input class="gm-input" id="gm-bs-every" type="number" min="${EVERY.min}" max="${EVERY.max}" step="0.5" value="${slot.every}" /><span class="gm-unit">s</span></label></div>
+             <div class="gm-hint">Click backgrounds in the order they play, click one again to take it out. They play in turn until the next time.</div>`
+          : ""
+      }
+      <div class="gm-bs-grid">${choice(null, NONE)}${choice({ type: BLUR }, BLUR)}</div>
+      <div class="gm-sub">Your images</div>
+      ${
+        customs.length
+          ? `<div class="gm-bs-grid">${customs.map((b) => choice(toRef(b), label(toRef(b)))).join("")}</div>`
+          : '<div class="gm-empty">Upload images in Gather’s camera settings (Background effects): they show up here.</div>'
+      }
+      <div class="gm-sub">Gather’s</div>
+      <div class="gm-bs-grid">${defaults.map((b) => choice(toRef(b), label(toRef(b)))).join("")}</div>
+    </div>`;
+  }
+  function renderList() {
+    if (!root?.isConnected) return;
+    const list = root.querySelector("#gm-bs-list");
+    // The open picker keeps its scroll while backgrounds are added to a slideshow.
+    const oldPicker = list.querySelector(".gm-bs-picker");
+    const scroll = oldPicker?.dataset.slot === picking ? oldPicker.scrollTop : 0;
+    root.querySelector("#gm-bs-toggle").checked = settings.enabled;
+    list.innerHTML = settings.slots.length
+      ? sorted()
+          .map(
+            (s) =>
+              `<div class="gm-item gm-bs-slot" data-id="${escapeHtml(s.id)}"><input class="gm-input gm-bs-time" type="time" step="60" value="${escapeHtml(s.time)}" title="From this time" /><button class="gm-bs-pick" title="${escapeHtml(describe(s).replace(/^a /, "A "))}: click to change">${tile(s.frames[0], s.frames.length > 1 ? " gm-bs-stack" : "")}<span class="gm-item-title">${escapeHtml(shortLabel(s))}</span></button><div class="gm-actions"><button class="gm-iconbtn gm-danger" data-del title="Remove this time"><i class="gm-i" data-i="trash-2"></i></button></div></div>${picking === s.id ? renderPicker(s) : ""}`,
+          )
+          .join("")
+      : '<div class="gm-empty">No times yet</div>';
+    list.querySelectorAll(".gm-bs-slot").forEach((row) => {
+      const slot = settings.slots.find((s) => s.id === row.dataset.id);
+      const time = row.querySelector(".gm-bs-time");
+      time.addEventListener("keydown", (e) => e.stopPropagation());
+      // The list is sorted again once the field is left, not while typing, and
+      // only when the order changed: rebuilding it would drop the click that
+      // took the focus away.
+      time.addEventListener("change", () => {
+        if (!TIME_RE.test(time.value)) return;
+        edit(() => (slot.time = time.value));
+        renderStatus();
+      });
+      time.addEventListener("blur", () => {
+        const shown = [...list.querySelectorAll(".gm-bs-slot")].map((r) => r.dataset.id).join();
+        if (shown !== sorted().map((s) => s.id).join()) renderList();
+      });
+      row.querySelector(".gm-bs-pick").onclick = () => {
+        picking = picking === slot.id ? null : slot.id;
+        slideshowMode = slot.frames.length > 1;
+        renderList();
+      };
+      row.querySelector("[data-del]").onclick = () => {
+        edit(() => (settings.slots = settings.slots.filter((s) => s !== slot)));
+        if (picking === slot.id) picking = null;
+        renderList();
+      };
+    });
+    const slot = settings.slots.find((s) => s.id === picking);
+    const picker = list.querySelector(".gm-bs-picker");
+    if (slot && picker) {
+      picker.scrollTop = scroll;
+      // Switching to "One background" changes nothing until one is clicked.
+      picker.querySelectorAll("#gm-bs-mode button").forEach((button) => {
+        button.onclick = () => {
+          slideshowMode = button.dataset.mode === "slideshow";
+          renderList();
+        };
+      });
+      const every = picker.querySelector("#gm-bs-every");
+      every?.addEventListener("keydown", (e) => e.stopPropagation());
+      // Only the slot's label is updated: rebuilding the list here would drop
+      // the click that took the focus away.
+      every?.addEventListener("change", () => {
+        const value = Math.round(Number(every.value) * 10) / 10;
+        if (!validEvery(value)) {
+          every.value = slot.every;
+          return;
+        }
+        edit(() => (slot.every = value));
+        const title = list.querySelector(`.gm-bs-slot[data-id="${CSS.escape(slot.id)}"] .gm-item-title`);
+        if (title) title.textContent = shortLabel(slot);
+        renderStatus();
+      });
+      picker.querySelectorAll(".gm-bs-choice").forEach((button) => {
+        button.onclick = () => {
+          const ref = JSON.parse(button.dataset.ref);
+          if (!slideshowMode) {
+            edit(() => (slot.frames = [ref]));
+            picking = null;
+          } else {
+            const at = slot.frames.findIndex((f) => sameRef(f, ref));
+            if (at === -1) edit(() => slot.frames.push(ref));
+            else if (slot.frames.length > 1) edit(() => slot.frames.splice(at, 1));
+          }
+          renderList();
+        };
+      });
+    }
+    renderStatus();
+  }
+  function addSlot() {
+    const taken = new Set(settings.slots.map((s) => s.time));
+    const last = sorted().at(-1);
+    let hour = last ? (Number(last.time.slice(0, 2)) + 1) % 24 : 12;
+    for (let i = 0; i < 24 && taken.has(`${String(hour).padStart(2, "0")}:00`); i++)
+      hour = (hour + 1) % 24;
+    const slot = cleanSlot({
+      time: `${String(hour).padStart(2, "0")}:00`,
+      frames: [toRef(av().videoEffect)],
+    });
+    edit(() => settings.slots.push(slot));
+    picking = slot.id;
+    slideshowMode = false;
+    renderList();
+  }
+
+  ctx.style(`
+    #gather-mods-panel .gm-bs-slot { gap:6px; padding-left:4px; }
+    #gather-mods-panel .gm-bs-time { width:80px; flex:none; height:28px; padding:0 6px; }
+    #gather-mods-panel .gm-bs-pick { display:flex; align-items:center; gap:8px; flex:1; min-width:0; height:28px; padding:0; border:0;
+      background:none; text-align:left; cursor:pointer; }
+    #gather-mods-panel .gm-bs-tile { position:relative; display:grid; place-items:center; width:40px; height:24px; flex:none; overflow:hidden;
+      border-radius:5px; background:var(--gm-fill-2); font-size:10px; font-weight:500; color:var(--gm-text-2); }
+    #gather-mods-panel .gm-bs-tile img { width:100%; height:100%; object-fit:cover; }
+    #gather-mods-panel .gm-bs-tile.gm-bs-blur span { filter:blur(.6px); }
+    #gather-mods-panel .gm-bs-tile.gm-bs-stack { overflow:visible; box-shadow:3px -3px 0 -1px var(--gm-fill-2); }
+    #gather-mods-panel .gm-bs-tile.gm-bs-stack img { border-radius:5px; }
+    #gather-mods-panel .gm-bs-order { position:absolute; top:3px; left:3px; min-width:15px; height:15px; padding:0 4px; border-radius:8px;
+      background:var(--gm-accent); color:var(--gm-on-accent); font-size:10px; font-weight:600; line-height:15px; text-align:center; }
+    #gather-mods-panel .gm-bs-picker { display:flex; flex-direction:column; gap:6px; max-height:300px; overflow:auto; margin:2px 0 6px;
+      padding:8px; border-radius:10px; background:var(--gm-fill); }
+    #gather-mods-panel .gm-bs-picker > * { flex:none; }
+    #gather-mods-panel .gm-bs-picker .gm-sub { margin:2px 0 0; }
+    #gather-mods-panel .gm-bs-picker .gm-prop { padding:0 0 0 2px; }
+    #gather-mods-panel .gm-bs-picker .gm-hint { padding:0 2px; }
+    #gather-mods-panel .gm-bs-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:6px; }
+    #gather-mods-panel .gm-bs-choice { padding:0; border:0; background:none; cursor:pointer; }
+    #gather-mods-panel .gm-bs-choice .gm-bs-tile { width:100%; height:auto; aspect-ratio:16 / 9; outline:2px solid transparent; outline-offset:-2px; }
+    #gather-mods-panel .gm-bs-choice:hover .gm-bs-tile { outline-color:var(--gm-fill-2); }
+    #gather-mods-panel .gm-bs-choice .gm-bs-tile.on { outline-color:var(--gm-accent); }
+  `);
+  ctx.section({
+    title: "Background schedule",
+    status: () => {
+      if (!settings.enabled) return null;
+      const now = current();
+      if (!now) return null;
+      if (slideshow()?.paused === "") return "Slideshow";
+      return now.next === now.slot ? "On" : `Until ${now.next.time}`;
+    },
+    html: `
+      <label class="gm-toggle">
+        <span class="gm-toggle-text"><span class="gm-toggle-title">Background schedule</span><span class="gm-hint">Switches your camera background at the times below</span></span>
+        <input type="checkbox" class="gm-switch" id="gm-bs-toggle" />
+      </label>
+      <div class="gm-list" id="gm-bs-list"></div>
+      <div class="gm-btn-row"><button class="gm-btn" id="gm-bs-add"><i class="gm-i" data-i="clock"></i>Add a time</button></div>
+      <div class="gm-note"><i class="gm-i sm" data-i="sun-moon"></i><span id="gm-bs-status"></span></div>`,
+    mount(el) {
+      root = el;
+      el.querySelector("#gm-bs-toggle").addEventListener("change", (e) => {
+        settings.enabled = e.target.checked;
+        save();
+        // Turned on: the slot running now applies right away.
+        if (settings.enabled) localStorage.removeItem(APPLIED_KEY);
+        check();
+        animate();
+        renderStatus();
+      });
+      el.querySelector("#gm-bs-add").onclick = addSlot;
       renderList();
     },
   });
